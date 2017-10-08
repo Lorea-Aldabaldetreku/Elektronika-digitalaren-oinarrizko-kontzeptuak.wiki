@@ -4,6 +4,8 @@ Icezum Alhambra plaka eta Icestudio aplikazioaren bidez, zirkuitu elektronikoak 
 
 ## Logic Toons: [lotura](https://www.youtube.com/playlist?list=PLVkFg3Ug7NLO2A2-MguyVQnMlNAalJoly)
 
+## Batxilergoko lan bilduma deskargatu: [lotura](Logic Toons: [lotura](https://www.youtube.com/playlist?list=PLVkFg3Ug7NLO2A2-MguyVQnMlNAalJoly)
+
 ![](https://github.com/Lorea-Aldabaldetreku/Teknologia-digitalean-murgiltzen/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/seccion-01-portada.png)
 
 
