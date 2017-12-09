@@ -29,10 +29,10 @@ Displayaren pinout-a:
 | 3   | Puntua     |  _D12_   |
 | 4   | C segmentua     | GP2    |
 | 5   | G segmentua     | GP6    |
-| 6   | 4. digitua     |  D10   |
+| 6   | 4. digitua     |  D0   |
 | 7   | B segmentua     | GP1    |
-| 8   | 3. digitua     |  D11   |
-| 9   | 2. digitua     |  D12   |
+| 8   | 3. digitua     |  D1   |
+| 9   | 2. digitua     |  D2   |
 | 10   | F segmentua     |  GP5   |
 | 11   | A segmentua     |  GP0   |
-| 12   | 1. digitua     |   D13  |
+| 12   | 1. digitua     |   D3  |
