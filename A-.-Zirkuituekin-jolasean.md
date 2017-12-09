@@ -23,13 +23,16 @@ Zirkuitua muntatzeko beharrezkoak diren elementuak:
 Displayaren pinout-a:
 
 | KYX-5461AS | Azalpena | Icezum Alhambra |
-| :---         |     :---:      | :--- |
-| 1   | E segmentua     |     |
-| 2   | E segmentua     |     |
-| 2   | E segmentua     |     |
-| 2   | E segmentua     |     |
-| 2   | E segmentua     |     |
-| 2   | E segmentua     |     |
-| 2   | E segmentua     |     |
-| 2   | E segmentua     |     |
-| 2   | E segmentua     |     |
+|  :---:   |     :---      | :---: |
+| 1   | E segmentua     | GP4  |
+| 2   | D segmentua     | GP3    |
+| 3   | Puntua     |     |
+| 4   | C segmentua     | GP2    |
+| 5   | G segmentua     | GP6    |
+| 6   | 4. digitua     |  D10   |
+| 7   | B segmentua     | GP1    |
+| 8   | 3. digitua     |  D11   |
+| 9   | 2. digitua     |  D12   |
+| 10   | F segmentua     |  GP5   |
+| 11   | A segmentua     |  GP0   |
+| 12   | 1. digitua     |   D13  |
