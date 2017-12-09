@@ -6,7 +6,7 @@ Zirkuitua muntatzeko beharrezkoak diren elementuak:
 
 * KYX-5461AS displaya
 
-* 2N222 NPN 4 transistore
+* [2N222](http://www.onsemi.com/pub/Collateral/P2N2222A-D.PDF) NPN 4 transistore
 
 * 1000 Ω-eko 4 erresistentzia
 
