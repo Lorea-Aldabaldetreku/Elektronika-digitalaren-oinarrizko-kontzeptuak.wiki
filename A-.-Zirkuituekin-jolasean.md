@@ -26,7 +26,7 @@ Displayaren pinout-a:
 |  :---:   |     :---      | :---: |
 | 1   | E segmentua     | GP4  |
 | 2   | D segmentua     | GP3    |
-| 3   | Puntua     |     |
+| 3   | Puntua     |  _D12_   |
 | 4   | C segmentua     | GP2    |
 | 5   | G segmentua     | GP6    |
 | 6   | 4. digitua     |  D10   |
