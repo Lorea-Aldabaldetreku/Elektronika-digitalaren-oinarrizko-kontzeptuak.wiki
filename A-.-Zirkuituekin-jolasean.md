@@ -1,4 +1,6 @@
-## Zirkuituekin jolasean
+### RGBa
+
+### Anodo komuneko 7 segmentuko 1 digitudun displaya
 
 ### Katodo komuneko 7 segmentuko 4 digitudun displaya
 
