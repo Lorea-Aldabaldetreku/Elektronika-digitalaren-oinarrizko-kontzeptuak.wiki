@@ -36,3 +36,7 @@ Displayaren pinout-a:
 | 10   | F segmentua     |  GP5   |
 | 11   | A segmentua     |  GP0   |
 | 12   | 1. digitua     |   D3  |
+
+Displayaren konexioak: [irudia](https://raw.githubusercontent.com/Lorea-Aldabaldetreku/Elektronika-digitalaren-oinarrizko-kontzeptuak/master/irudiak/display4digitu/Display4digAlhambra_bb.png) [Fritzing artxiboa deskargatu](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitalaren-oinarrizko-kontzeptuak/blob/master/irudiak/display4digitu/Display4digAlhambra.fzz?raw=true)
+
+
