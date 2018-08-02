@@ -18,4 +18,4 @@
 
 10. Goranzko ertz detektagailua
 
-11. Debouncerra
+11. Erreboteen aurkakoa
