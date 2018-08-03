@@ -19,3 +19,7 @@
 10. [Goranzko ertz detektagailua](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitalaren-oinarrizko-kontzeptuak/wiki/10.-Goranzko-ertz-detektagailua)
 
 11. [Erreboteen aurkakoa](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitalaren-oinarrizko-kontzeptuak/wiki/11.-Erroboteen-aurkakoa)
+
+A. RGBaren konexioak
+
+B. Displayen konexioak
