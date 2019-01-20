@@ -20,6 +20,6 @@
 
 11. [Erreboteen aurkakoa](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitalaren-oinarrizko-kontzeptuak/wiki/11.-Erroboteen-aurkakoa)
 
-A. RGBaren konexioak
+A. [Displayekin praktikak](https://docs.google.com/document/d/1FNdPAq9e6fTdKgHvu8IxT0isndqI5BC1rWZf0JUlXvM/edit)
 
 B. Displayen konexioak
